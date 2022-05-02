@@ -2,7 +2,7 @@
 
 lädt man eine geänderte Datei auf github hoch, so kann man dort unter den einzelnen Dateien und dem den Punkt History die Änderungen einsehen. Alle comitteten Version sind in einer Liste zu finden. Klick man auf die Option mit den ID, so zeigt github die diff-Datei an, die sich auch zum Patchen benutzen lässt.
 
-![](https://github.com/d4rkphiber/tools/blob/main/images/git-hist.png?raw=true)
+![](https://github.com/d4rkphiber/tools/blob/main/images/github-hist.png?raw=true)
 
 So sehen die diffs aus
 
