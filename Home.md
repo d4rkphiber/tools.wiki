@@ -1,11 +1,11 @@
 Anlegen user id
 
-`git config --global user.email "dab@ct.de"`
-`git commit -m "changed system/openssl to pts/openssl"`
-`[master 6a3acf1] changed system/openssl to pts/openssl`
- `1 file changed, 1 insertion(+), 1 deletion(-)`
-`dab@dab-Predator:~/Makebench/single-board-computer$`
-
+```git config --global user.email "dab@ct.de"
+git commit -m "changed system/openssl to pts/openssl"
+[master 6a3acf1] changed system/openssl to pts/openssl
+1 file changed, 1 insertion(+), 1 deletion(-)
+dab@dab-Predator:~/Makebench/single-board-computer$
+````
 zum Repo pushen
 
 `git push origin master`
