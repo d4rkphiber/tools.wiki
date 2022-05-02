@@ -1,6 +1,7 @@
 Anlegen user id
 
-```git config --global user.email "dab@ct.de"
+```
+git config --global user.email "dab@ct.de"
 git commit -m "changed system/openssl to pts/openssl"
 [master 6a3acf1] changed system/openssl to pts/openssl
 1 file changed, 1 insertion(+), 1 deletion(-)
@@ -8,7 +9,8 @@ dab@dab-Predator:~/Makebench/single-board-computer$
 ````
 zum Repo pushen
 
-````git push origin master
+````
+git push origin master
 Username for 'https://github.com': 
 Password for 'https://dabmake@github.com': 
 Zähle Objekte: 4, Fertig.
@@ -56,7 +58,8 @@ dab@dab-Predator:~/Makebench$
 
 Neues Repo für Python-Skripte für Anki Vector
 
-```dab@dab-Alpha:~/anki_ws$ ls -al
+```
+dab@dab-Alpha:~/anki_ws$ ls -al
 insgesamt 20`
 drwxr-xr-x  2 dab dab 4096 Feb  9 12:24 .`
 drwxr-xr-x 31 dab dab 4096 Feb  7 00:29 ..`
@@ -67,7 +70,8 @@ drwxr-xr-x 31 dab dab 4096 Feb  7 00:29 ..`
 
 3 Dateien mit unterschiedlich langen Skripten
 
-````dab@dab-Alpha:~/anki_ws$ git init
+````
+dab@dab-Alpha:~/anki_ws$ git init
 Leeres Git-Repository in /home/dab/anki_ws/.git/ initialisiert
 
 dab@dab-Alpha:~/anki_ws$ ls -al
@@ -82,7 +86,8 @@ drwxr-xr-x  7 dab dab 4096 Feb 10 11:48 .git
 
 hinzugekommen ist ein Versteckter Ordner names .git
 
-````dab@dab-Alpha:~/anki_ws$ cd .git
+````
+dab@dab-Alpha:~/anki_ws$ cd .git
 dab@dab-Alpha:~/anki_ws/.git$ ls -al
 insgesamt 40
 drwxr-xr-x 7 dab dab 4096 Feb 10 11:48 .
@@ -98,6 +103,7 @@ drwxr-xr-x 4 dab dab 4096 Feb 10 11:48 refs
 ````
 Die Daten und Ordner enthalten im Moment eher nur Dummy-Daten und müssen/sollten konfiguriert werden. Da wir planen, später das Repo auf Github zu pushen, konfigurieren wir die Nutzerdaten. Die kann man in die Datei config für jedes Repo einzeln schreiben, oder global mit folgenden Befehlen anlegen.
 
-````dab@dab-Alpha:~/anki_ws$ git config --global user.name "dabmake"
+````
+dab@dab-Alpha:~/anki_ws$ git config --global user.name "dabmake"
 dab@dab-Alpha:~/anki_ws$ git config --global user.email "dab@ct.de"
 ````
